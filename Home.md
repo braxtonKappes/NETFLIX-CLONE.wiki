@@ -1,1 +1,1 @@
-Welcome to the NEATFLIX wiki!
+Welcome to the NEATFLIX-CLONE wiki!
