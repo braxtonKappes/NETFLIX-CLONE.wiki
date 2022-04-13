@@ -16,7 +16,7 @@
 ### 4. Movies
    * (C) Users can add movies to a channel.
    * (R) Users can view their movies in a channel.
-   * (D) Users can delete movies from their channel.
+   * (D) Users can remove movies from their channel.
 
 ### 5. Search Bar (Bonus)
 
