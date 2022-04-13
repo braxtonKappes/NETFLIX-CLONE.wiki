@@ -60,3 +60,25 @@
 - As a logged in user, I want to be able to delete and edit my channels.
   - While on `/channels/:channelId`:
     - I can edit/delete a channel.
+
+## Profiles
+
+### Create Profiles
+
+- As a logged in user, I want to be able to create profiles with a quick and easy button.
+  - While on `/profiles`:
+    - I can create a profile.
+
+### Viewing Profiles
+
+- As a logged in user, I want to be able to view profiles.
+  - While on `/profiles`:
+    - I can see all the profiles available for booking.
+
+### Deleting and Editing Profiles
+
+- As a logged in user, I want to be able to delete and edit my profiles.
+  - While on `/profiles/:profileId`:
+    - I can edit/delete a profile.
+
+
