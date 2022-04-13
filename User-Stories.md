@@ -83,7 +83,7 @@
 
 ## Movies
 
-### Add Movies
+### Add Movies to a Channel
 
 - As a logged in user, I want to be able to add movies to a channel with a quick and easy button.
   - While on `/`:
@@ -95,7 +95,7 @@
   - While on `/mychannels/:channelId`:
     - I can see all the movies I have added to a channel.
 
-### Removing a movie from a channel
+### Removing a Movie from a Channel
 
 - As a logged in user, I want to be able to remove movies from any one of my channels.
   - While on `/mychannels/:channelId`:
