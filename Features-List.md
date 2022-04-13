@@ -18,6 +18,6 @@
    * (R) Users can view their movies in a channel.
    * (D) Users can delete movies from their channel.
 
-### 4. Search Bar (Bonus)
+### 5. Search Bar (Bonus)
 
-### 5. Watched (Bonus)
+### 6. Watched (Bonus)
