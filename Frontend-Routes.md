@@ -13,5 +13,8 @@ _List of users channels_
 ### `/mychannels/:channelId`
 _A list of all the movies/shows in a channel_
 
+### `/profiles/manage`
+_Page for viewing profiles to edit_
+
 ### `/profiles/:profileId`
 _Page for editing a profile_
