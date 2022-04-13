@@ -13,6 +13,6 @@
    * (R) Users can view their profiles own.
    * (UD) Users can edit and delete profiles they make.
 
-### 6. Search Bar (Bonus)
+### 4. Search Bar (Bonus)
 
-### 7. Watched (Bonus)
+### 5. Watched (Bonus)
