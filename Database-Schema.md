@@ -1,2 +1,1 @@
-![NETFLIX_DB_SCHEMA](https://user-images.githubusercontent.com/46814977/163250467-4ce98ba9-0bb8-4957-88ec-07c1d0ac9ea6.jpg)
-
+![Database-Schema](https://user-images.githubusercontent.com/46814977/163500222-6259aacd-638e-41b8-a297-7ecff5110e01.jpg)
