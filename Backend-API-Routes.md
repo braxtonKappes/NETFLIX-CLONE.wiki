@@ -10,11 +10,11 @@ _Logged in users can logout_
 
 ## My Channels
 _Users can create, view, edit, and delete channels_
- *  `GET /api/channels`
- *  `GET /api/channels/:channelId`
- *  `POST /api/channels`
- *  `PUT /api/channels/:channelId`
- *  `DELETE /api/channels/:channelId`
+ *  `GET /api/notes`
+ *  `GET /api/notes/:noteId`
+ *  `POST /api/notes`
+ *  `PUT /api/notes/:noteId`
+ *  `DELETE /api/notes/:noteId`
 
 ## Profiles
 _Users can create, view, edit, and delete profiles_
