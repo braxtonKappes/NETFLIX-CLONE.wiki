@@ -41,25 +41,25 @@
     - I can log out of my account and be redirected to the home page displaying recently reviewed albums.
         - So that I can easily log out to keep my information secure.
 
-## My Channels
+## My Notes
 
-### Create Channels
+### Create Notes
 
-- As a logged in user, I want to be able to create channels with a quick and easy button.
-  - While on `/channels`:
-    - I can create a channel.
+- As a logged in user, I want to be able to create notes with a quick and easy button.
+  - While on `/mynotes/:profileId`:
+    - I can create a note.
 
-### Viewing Channels
+### Viewing Notes
 
-- As a logged in user, I want to be able to view channels.
-  - While on `/channels`:
-    - I can see all the channels available for booking.
+- As a logged in user, I want to be able to view notes.
+  - While on `/mynotes/:profileId`:
+    - I can see all the notes available for booking.
 
-### Deleting and Editing channels
+### Deleting and Editing notes
 
-- As a logged in user, I want to be able to delete and edit my channels.
-  - While on `/channels/:channelId`:
-    - I can edit/delete a channel.
+- As a logged in user, I want to be able to delete and edit my notes.
+  - While on `/mynotes/:profileId`:
+    - I can edit/delete a note.
 
 ## Profiles
 
