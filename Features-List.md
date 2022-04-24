@@ -8,10 +8,10 @@
    * (R) Users can view their profiles via a drop-down list.
    * (UD) Users can edit and delete profiles they make.
 
-### 3. My Channels
-   * (C) Users can host(create) channels.
-   * (R) Users can view channels they have made.
-   * (UD) Users can edit and delete channels that they create.
+### 3. My Notes
+   * (C) Users can add notes.
+   * (R) Users can view notes they have made.
+   * (UD) Users can edit and delete notes that they add.
 
 ### 4. Movies
    * (C) Users can add movies to a channel.
